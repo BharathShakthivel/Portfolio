@@ -3,13 +3,12 @@
 export const site = {
   name: 'Bharath Shakthivel',
   title: 'Software Engineer',
-  location: 'Dublin, Ireland',
-  tagline:
-    'Building data-driven applications, AI-powered systems, and scalable cloud solutions.',
+  location: 'India & Ireland',
+  tagline: 'Software engineering, applied AI and data systems',
   meta: {
     description:
-      'Portfolio of Bharath Shakthivel — MSc Data Analytics student and aspiring Software Engineer specialising in Python, AI, Data Engineering, Cloud, and Full-Stack Development.',
-    canonicalUrl: 'https://bharathshakthivel.com',
+      'Bharath Shakthivel builds machine learning models and data pipelines with Python and SQL. Explore selected projects and experience in AWS hardware operations.',
+    canonicalUrl: 'https://portfolio-two-delta-zbk5shc079.vercel.app',
     ogLocale: 'en_IE',
   },
 } as const
@@ -24,39 +23,31 @@ export const cv = {
 
 /** Fields for schema.org Person JSON-LD */
 export const jsonLdPerson = {
-  addressLocality: 'Dublin',
-  addressCountry: 'IE',
   includeEmail: true,
   image: null as string | null,
 } as const
 
 export const navLinks = [
-  { id: 'about', label: 'About' },
-  { id: 'skills', label: 'Skills' },
-  { id: 'projects', label: 'Projects' },
+  { id: 'projects', label: 'Work' },
   { id: 'experience', label: 'Experience' },
-  { id: 'repos', label: 'GitHub' },
+  { id: 'about', label: 'About' },
   { id: 'contact', label: 'Contact' },
 ] as const
 
 export const hero = {
-  eyebrow: `${site.title} · ${site.location}`,
-  headline:
-    'Turning data, AI, and software engineering into real-world business impact.',
+  eyebrow: 'Available for work',
+  headline: site.name,
   subtext:
-    'MSc Data Analytics student with experience supporting AI-driven systems for Amazon. Passionate about software engineering, cloud technologies, machine learning, and scalable data solutions across Ireland and Europe.',
-  primaryCta: { label: 'View Projects', href: '#projects' },
-  secondaryCta: { label: 'Contact Me', href: '#contact' },
+    'I build machine learning models and data pipelines with Python and SQL. My work spans public health research, retail analytics and cloud infrastructure.',
+  primaryCta: { label: 'View work', href: '#projects' },
+  secondaryCta: { label: 'Contact me', href: '#contact' },
 } as const
 
 export const about = {
-  heading: 'About',
+  heading: 'About me',
   paragraphs: [
-    'I am an MSc Data Analytics student based in Dublin with a strong interest in Software Engineering, Artificial Intelligence, Cloud Technologies, and Data Engineering. My journey into tech began after completing my Bachelor’s degree in Automobile Engineering and running a family-operated business, where I developed strong problem-solving, communication, and operational management skills.',
-    
-    'Professionally, I have worked as a Data Analyst supporting Amazon projects involving AI systems, recommendation engines, and robotics-related initiatives. This experience exposed me to large-scale machine learning workflows, data validation pipelines, quality assurance processes, and cross-functional collaboration in fast-paced environments.',
-    
-    'I enjoy building end-to-end projects involving Python, SQL, cloud technologies, machine learning, dashboards, and full-stack applications. I am actively seeking graduate and junior-level opportunities across Software Engineering, Data Engineering, AI, Cloud, and Analytics roles within Ireland and Europe.',
+    'I started in automobile engineering and went on to run a printing business. Planning production taught me to ask where time and materials were being lost. That question drew me to data analytics.',
+    'At Dublin Business School, I studied how machine learning could help identify physical inactivity in Ireland. I also worked on data quality for live sports at Amazon and tested server hardware at AWS through GemPool.',
   ],
 } as const
 
@@ -92,13 +83,7 @@ export const skills = {
     },
     {
       name: 'Frontend & Backend',
-      items: [
-        'React',
-        'Node.js',
-        'REST APIs',
-        'HTML/CSS',
-        'Tailwind CSS',
-      ],
+      items: ['React', 'Node.js', 'REST APIs', 'HTML/CSS', 'Tailwind CSS'],
     },
     {
       name: 'Data Engineering & BI',
@@ -138,14 +123,16 @@ export const projects = {
         'Time-Series Analysis',
         'Data Visualisation',
       ],
-      githubUrl: 'https://github.com/BharathShakthivel/Deep-Learning/tree/main/Conformal%20LSTM%20Classifier%20for%20Anomaly%20Detection',
+      githubUrl:
+        'https://github.com/BharathShakthivel/Deep-Learning/tree/main/Conformal%20LSTM%20Classifier%20for%20Anomaly%20Detection',
     },
     {
       title: 'Customer Churn Prediction System',
       description:
         'Built a machine learning pipeline to predict telecom customer churn using supervised learning models. Performed feature engineering, model optimisation, and dashboard reporting to generate business insights for customer retention strategies.',
       stack: ['Python', 'Scikit-Learn', 'SQL', 'Power BI'],
-      githubUrl: 'https://github.com/BharathShakthivel/Customer-Churn-Prediction',
+      githubUrl:
+        'https://github.com/BharathShakthivel/Customer-Churn-Prediction',
     },
     {
       title: 'Airline Passenger Satisfaction – Power BI vs Tableau Analysis',
@@ -159,7 +146,8 @@ export const projects = {
         'Business Intelligence',
         'Excel',
       ],
-      githubUrl: 'https://github.com/BharathShakthivel/Data-Analytics/tree/main/Airline%20Customer%20Satisfaction%20Insights%20Dashboard',
+      githubUrl:
+        'https://github.com/BharathShakthivel/Data-Analytics/tree/main/Airline%20Customer%20Satisfaction%20Insights%20Dashboard',
     },
     {
       title: 'Predictive Modelling of Physical Inactivity in Irish Adults',
@@ -219,10 +207,10 @@ export const experience = {
     'Professional experience across data centre operations, ML data annotation, business transformation, and cross-functional collaboration across Ireland and India.',
   roles: [
     {
-      company: 'Amazon Web Services (via Gempool)',
-      title: 'Data Center Technical Operations Engineer',
+      company: 'AWS re:Cycle (via GemPool)',
+      title: 'Data Centre Technician',
       location: 'Dublin, Ireland',
-      period: 'Jun 2026 — Present',
+      period: '2026 · Five-month contract',
       bullets: [
         'Executed failure analysis and hardware diagnostics on enterprise servers, storage devices, and networking equipment to determine repair, reuse, or disposal pathways.',
         'Performed functional testing of CPUs, memory modules, SSDs, HDDs, NICs, and power supplies against AWS operational procedures, maintaining 95% testing accuracy.',
@@ -261,7 +249,7 @@ export const experience = {
       company: 'Carelink (Rehab Group)',
       title: 'Home Support Worker (Part-Time)',
       location: 'Dublin, Ireland',
-      period: 'Apr 2024 — Jun 2026',
+      period: 'Ended Jun 2026',
       bullets: [
         'Delivered person-centred support to older adults and individuals with disabilities while maintaining strict safeguarding and confidentiality standards.',
       ],
@@ -272,7 +260,7 @@ export const experience = {
 export const contact = {
   heading: 'Contact',
   intro:
-    'I’m actively seeking graduate and junior opportunities in Software Engineering, Data Engineering, AI, Cloud, and Analytics roles across Ireland and Europe.',
+    'I’m open to software, AI and data engineering roles in India and Ireland.',
   email: 'bharathshakthivel@gmail.com',
   social: [
     {
@@ -287,9 +275,9 @@ export const contact = {
 } as const
 
 export const githubSection = {
-  heading: 'Recent repositories',
+  heading: 'Selected repositories',
   intro:
-    'Explore my latest projects, experiments, and technical implementations on GitHub.',
+    'Explore my selected projects, experiments, and technical implementations on GitHub.',
 } as const
 
 export const footer = {
