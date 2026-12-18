@@ -51,6 +51,23 @@ const roles = [
   'Provided individual support to older adults and people with disabilities in Dublin.',
 ]
 
+function Arrow() {
+  return (
+    <svg
+      aria-hidden="true"
+      style={{ display: 'inline-block', verticalAlign: '-0.1em' }}
+      width="1em"
+      height="1em"
+      viewBox="0 0 16 16"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.5"
+    >
+      <path d="M3 13L13 3M4 3h9v9" />
+    </svg>
+  )
+}
+
 function Graphic({ id }: { id: number }) {
   return (
     <svg
@@ -140,7 +157,7 @@ export default function App() {
             </svg>
           </button>
           <a className="pill small" href={contact.social[1].href}>
-            GitHub <b>↗</b>
+            GitHub <Arrow />
           </a>
           <button
             className="mobile"
@@ -178,7 +195,7 @@ export default function App() {
                 View work <b>↓</b>
               </a>
               <a className="link" href="#contact">
-                Get in touch ↗
+                Get in touch <Arrow />
               </a>
             </div>
           </div>
@@ -190,7 +207,7 @@ export default function App() {
               Selected work<span>.</span>
             </h2>
             <a className="link" href={contact.social[1].href}>
-              GitHub ↗
+              GitHub <Arrow />
             </a>
           </div>
           <div className="cards">
@@ -212,7 +229,7 @@ export default function App() {
                   <p>{method}</p>
                   <p className="flow">{steps.join(' → ')}</p>
                   <a className="link" href={projects.items[id].githubUrl}>
-                    Source on GitHub ↗
+                    Source on GitHub <Arrow />
                   </a>
                 </div>
               </article>
@@ -221,7 +238,7 @@ export default function App() {
           <div className="more">
             {[5, 1, 0].map((i) => (
               <a key={i} href={projects.items[i].githubUrl}>
-                {projects.items[i].title} ↗
+                {projects.items[i].title} <Arrow />
               </a>
             ))}
           </div>
@@ -271,12 +288,12 @@ export default function App() {
           </h2>
           <p>{contact.intro}</p>
           <a className="email" href={'mailto:' + contact.email}>
-            {contact.email} ↗
+            {contact.email} <Arrow />
           </a>
           <div className="actions">
             {contact.social.map((s) => (
               <a key={s.label} href={s.href}>
-                {s.label} ↗
+                {s.label} <Arrow />
               </a>
             ))}
           </div>
