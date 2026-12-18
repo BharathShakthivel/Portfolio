@@ -10,11 +10,6 @@ export function buildPersonJsonLd(): Record<string, unknown> {
     description: site.meta.description,
     url: site.meta.canonicalUrl,
     sameAs: contact.social.map((s) => s.href),
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: jsonLdPerson.addressLocality,
-      addressCountry: jsonLdPerson.addressCountry,
-    },
   }
 
   if (jsonLdPerson.includeEmail) {
@@ -27,3 +22,4 @@ export function buildPersonJsonLd(): Record<string, unknown> {
 
   return person
 }
+
